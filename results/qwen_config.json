@@ -1,0 +1,25 @@
+{
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "ollama": "0.40.26",
+  "prompt": "Forecast tomorrow's daily ridership on the MRT Kajang line in Malaysia.\nUse only the supplied values. The target date is tomorrow. Weekly patterns and recent trends may matter.\nReturn a JSON object with one integer field \"rides\" for your best forecast of the daily count.\nTarget date: {day} ({weekday})\nYesterday relative to target: {lag1}\nSame weekday one week ago: {lag7}\nAverage over the previous seven days: {mean7}\nMedian of the last four matching weekdays: {median4}",
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_predict": 32,
+    "num_ctx": 2048
+  },
+  "format": {
+    "type": "object",
+    "properties": {
+      "rides": {
+        "type": "integer",
+        "minimum": 0
+      }
+    },
+    "required": [
+      "rides"
+    ],
+    "additionalProperties": false
+  }
+}
