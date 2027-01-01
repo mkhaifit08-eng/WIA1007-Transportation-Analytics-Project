@@ -1,0 +1,74 @@
+{
+  "model": "Linear regression",
+  "target": "rail_mrt_kajang",
+  "horizon_days": 1,
+  "trained_through": "2025-12-06",
+  "data_revision": "417efb468d5604e326769d00db1fda3e4f435082",
+  "versions": {
+    "python": "3.15.1",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "sklearn": "1.10.0",
+    "matplotlib": "3.11.2"
+  },
+  "selected_tree_settings": {
+    "Linear regression": {},
+    "Random forest": {
+      "max_depth": null,
+      "max_features": 0.7,
+      "min_samples_leaf": 8
+    },
+    "Gradient boosting": {
+      "learning_rate": 0.08,
+      "max_depth": 1,
+      "n_estimators": 80
+    }
+  },
+  "columns": [
+    "rail_mrt_kajang_lag_1",
+    "rail_mrt_kajang_lag_7",
+    "rail_mrt_kajang_rolling_mean_7",
+    "typical_weekday",
+    "day_of_week_Tuesday",
+    "day_of_week_Wednesday",
+    "day_of_week_Thursday",
+    "day_of_week_Friday",
+    "day_of_week_Saturday",
+    "day_of_week_Sunday",
+    "month_2",
+    "month_3",
+    "month_4",
+    "month_5",
+    "month_6",
+    "month_7",
+    "month_8",
+    "month_9",
+    "month_10",
+    "month_11",
+    "month_12"
+  ],
+  "intercept": 4873.954784170724,
+  "coefficients": [
+    0.0852384153802146,
+    -0.03736545178230721,
+    0.47799990549403193,
+    0.45683234876160356,
+    10240.428432905745,
+    11962.199873477011,
+    7983.26943586667,
+    9405.176768353655,
+    -22429.10825194662,
+    -28754.07078168703,
+    -196.58151377851664,
+    -2932.6022873257607,
+    1685.6067857674466,
+    2405.7683513737484,
+    825.0695711647718,
+    656.0472261284949,
+    885.0186517796536,
+    -2297.6537282984555,
+    -254.3457290282347,
+    1300.0110726123166,
+    2236.10436685164
+  ]
+}
